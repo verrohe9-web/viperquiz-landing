@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="ViperQuiz is a fast, multiplayer quiz experience for classrooms, communities, and teams." />
+  <title>ViperQuiz — Play smarter together</title>
+  <style>
+    :root { color-scheme: dark; --ink:#f7fbff; --muted:#aabbd0; --line:rgba(255,255,255,.14); --blue:#4ea1ff; --violet:#8b6cff; --panel:rgba(11,24,48,.72); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; color:var(--ink); background:#071124; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1120px, calc(100% - 40px)); margin:auto; }
+    nav { display:flex; align-items:center; justify-content:space-between; padding:24px 0; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:-.03em; font-size:1.2rem; }
+    .mark { display:grid; place-items:center; width:38px; height:38px; border-radius:12px; background:linear-gradient(135deg,var(--blue),var(--violet)); box-shadow:0 10px 35px rgba(78,161,255,.25); }
+    .navlinks { display:flex; gap:24px; color:var(--muted); font-size:.92rem; }
+    .hero { min-height:650px; display:grid; align-items:center; position:relative; overflow:hidden; }
+    .hero:before { content:""; position:absolute; width:680px; height:680px; right:-240px; top:-160px; background:radial-gradient(circle, rgba(78,161,255,.3), transparent 65%); pointer-events:none; }
+    .hero-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:72px; align-items:center; }
+    .eyebrow { color:#8fc5ff; font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.16em; }
+    h1 { font-size:clamp(3rem, 7vw, 6.2rem); line-height:.96; letter-spacing:-.07em; margin:18px 0 24px; max-width:760px; }
+    .lead { color:var(--muted); font-size:1.16rem; line-height:1.7; max-width:600px; }
+    .actions { display:flex; gap:14px; flex-wrap:wrap; margin-top:34px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:14px 20px; border-radius:13px; font-weight:750; border:1px solid var(--line); }
+    .primary { background:linear-gradient(135deg,var(--blue),var(--violet)); border:0; box-shadow:0 14px 30px rgba(78,161,255,.25); }
+    .ghost { color:#d9e7f7; background:rgba(255,255,255,.04); }
+    .card { padding:28px; border:1px solid var(--line); border-radius:28px; background:linear-gradient(150deg,rgba(25,54,99,.92),rgba(12,25,50,.72)); box-shadow:0 30px 80px rgba(0,0,0,.28); }
+    .screen { border:1px solid rgba(255,255,255,.16); border-radius:18px; overflow:hidden; background:#091a36; }
+    .screen-top { padding:12px 15px; display:flex; justify-content:space-between; color:#a9c2df; font-size:.75rem; border-bottom:1px solid var(--line); }
+    .screen-body { padding:22px; }
+    .question { color:#fff; font-size:1.25rem; line-height:1.35; margin:0 0 18px; }
+    .option { padding:13px; margin:10px 0; border-radius:11px; background:rgba(255,255,255,.07); color:#d5e3f4; border:1px solid transparent; }
+    .option.active { border-color:#62adff; background:rgba(78,161,255,.18); }
+    .section { padding:88px 0; border-top:1px solid rgba(255,255,255,.08); }
+    .section h2 { font-size:clamp(2rem,4vw,3.4rem); letter-spacing:-.05em; margin:0 0 14px; }
+    .section-intro { color:var(--muted); line-height:1.7; max-width:650px; }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:36px; }
+    .feature { padding:24px; border:1px solid var(--line); border-radius:20px; background:var(--panel); }
+    .feature strong { display:block; margin-bottom:10px; font-size:1.05rem; }
+    .feature p { color:var(--muted); line-height:1.65; margin:0; font-size:.95rem; }
+    footer { padding:28px 0 46px; color:#8298b4; font-size:.9rem; display:flex; justify-content:space-between; gap:20px; }
+    @media (max-width: 760px) { .hero-grid { grid-template-columns:1fr; gap:38px; } .hero { min-height:auto; padding:54px 0 76px; } .features { grid-template-columns:1fr; } .navlinks { display:none; } footer { flex-direction:column; } }
+  </style>
+</head>
+<body>
+  <header class="wrap"><nav><a class="brand" href="#top"><span class="mark">V</span><span>ViperQuiz</span></a><div class="navlinks"><a href="#features">Features</a><a href="#how">How it works</a><a href="https://viperquiz-nrvaosi4.manus.space">Open game</a></div></nav></header>
+  <main id="top">
+    <section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Multiplayer quiz platform</div><h1>Play smarter. Together.</h1><p class="lead">ViperQuiz brings fast, engaging quiz rooms to classrooms, communities, and teams. Create a room, invite players, and turn every question into a shared moment.</p><div class="actions"><a class="btn primary" href="https://viperquiz-nrvaosi4.manus.space">Play ViperQuiz</a><a class="btn ghost" href="#features">Explore features</a></div></div><div class="card"><div class="screen"><div class="screen-top"><span>LIVE ROOM · VP-2048</span><span>12 players</span></div><div class="screen-body"><p class="question">Which planet is known as the Red Planet?</p><div class="option active">A&nbsp;&nbsp; Mars</div><div class="option">B&nbsp;&nbsp; Venus</div><div class="option">C&nbsp;&nbsp; Jupiter</div><div class="option">D&nbsp;&nbsp; Mercury</div></div></div></div></div></section>
+    <section class="section" id="features"><div class="wrap"><h2>Built for lively quiz rooms.</h2><p class="section-intro">A focused game experience with room controls, synchronized questions, results, and tools for hosts.</p><div class="features"><article class="feature"><strong>Fast multiplayer rooms</strong><p>Invite players into a shared room and keep everyone on the same question and timer.</p></article><article class="feature"><strong>Flexible game controls</strong><p>Configure question counts, time limits, themes, and the experience your room needs.</p></article><article class="feature"><strong>Host-ready tools</strong><p>Manage rooms, review results, and keep the quiz experience clear for every participant.</p></article></div></div></section>
+    <section class="section" id="how"><div class="wrap"><h2>Start in three steps.</h2><p class="section-intro">Open ViperQuiz, create a room, and share the room code. Players join from their devices and the game begins.</p><div class="actions"><a class="btn primary" href="https://viperquiz-nrvaosi4.manus.space">Open ViperQuiz</a></div></div></section>
+  </main>
+  <footer class="wrap"><span>© 2026 ViperTechs · ViperQuiz</span><span>Independent product landing page</span></footer>
+</body>
+</html>
